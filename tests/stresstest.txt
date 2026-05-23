@@ -1,0 +1,385 @@
+Hata durumu için test edersek
+#define READER_COUNT 15
+#define WRITER_COUNT 10
+#define LOOP_COUNT 10
+============================================
+ Readers-Writers Problem Simulation
+============================================
+
+[1779364795] Reader 7 okudu. Ortak veri = 100
+[1779364795] Reader 8 okudu. Ortak veri = 100
+[1779364795] Reader 12 okudu. Ortak veri = 100
+[1779364795] Reader 13 okudu. Ortak veri = 100
+[1779364795] Reader 14 okudu. Ortak veri = 100
+[1779364795] Reader 15 okudu. Ortak veri = 100
+[1779364795] Writer 5 bekliyor...
+[1779364795] Writer 6 bekliyor...
+[1779364795] Writer 7 bekliyor...
+[1779364795] Writer 8 bekliyor...
+[1779364795] Reader 1 bekliyor...
+[1779364795] Reader 4 bekliyor...
+[1779364795] Reader 10 bekliyor...
+[1779364795] Writer 2 bekliyor...
+[1779364795] Writer 9 bekliyor...
+[1779364795] Reader 6 bekliyor...
+[1779364795] Reader 3 bekliyor...
+[1779364795] Reader 11 bekliyor...
+[1779364795] Writer 1 bekliyor...
+[1779364795] Reader 2 bekliyor...
+[1779364795] Writer 3 bekliyor...
+[1779364795] Writer 4 bekliyor...
+[1779364795] Reader 5 bekliyor...
+[1779364795] Writer 10 bekliyor...
+[1779364795] Reader 9 bekliyor...
+[1779364796] Writer 5 yazdi. Yeni ortak veri = 110
+[1779364797] Writer 6 yazdi. Yeni ortak veri = 120
+[1779364798] Reader 7 bekliyor...
+[1779364798] Reader 8 bekliyor...
+[1779364798] Reader 12 bekliyor...
+[1779364798] Reader 13 bekliyor...
+[1779364798] Reader 14 bekliyor...
+[1779364798] Reader 15 bekliyor...
+[1779364798] Writer 7 yazdi. Yeni ortak veri = 130
+[1779364799] Writer 5 bekliyor...
+[1779364799] Writer 8 yazdi. Yeni ortak veri = 140
+[1779364800] Writer 6 bekliyor...
+[1779364800] Writer 2 yazdi. Yeni ortak veri = 150
+[1779364801] Writer 7 bekliyor...
+[1779364801] Writer 9 yazdi. Yeni ortak veri = 160
+[1779364802] Writer 8 bekliyor...
+[1779364802] Writer 1 yazdi. Yeni ortak veri = 170
+[1779364803] Writer 2 bekliyor...
+[1779364803] Writer 3 yazdi. Yeni ortak veri = 180
+[1779364804] Writer 9 bekliyor...
+[1779364804] Writer 4 yazdi. Yeni ortak veri = 190
+[1779364805] Writer 1 bekliyor...
+[1779364805] Writer 10 yazdi. Yeni ortak veri = 200
+[1779364806] Writer 3 bekliyor...
+[1779364806] Writer 5 yazdi. Yeni ortak veri = 210
+[1779364807] Writer 4 bekliyor...
+[1779364807] Writer 6 yazdi. Yeni ortak veri = 220
+[1779364808] Writer 10 bekliyor...
+[1779364808] Writer 7 yazdi. Yeni ortak veri = 230
+[1779364809] Writer 5 bekliyor...
+[1779364809] Writer 8 yazdi. Yeni ortak veri = 240
+[1779364810] Writer 6 bekliyor...
+[1779364810] Writer 2 yazdi. Yeni ortak veri = 250
+[1779364811] Writer 7 bekliyor...
+[1779364811] Writer 9 yazdi. Yeni ortak veri = 260
+[1779364812] Writer 8 bekliyor...
+[1779364812] Writer 1 yazdi. Yeni ortak veri = 270
+[1779364813] Writer 2 bekliyor...
+[1779364813] Writer 3 yazdi. Yeni ortak veri = 280
+[1779364814] Writer 9 bekliyor...
+[1779364814] Writer 4 yazdi. Yeni ortak veri = 290
+[1779364815] Writer 10 yazdi. Yeni ortak veri = 300
+[1779364815] Writer 1 bekliyor...
+[1779364816] Writer 3 bekliyor...
+[1779364816] Writer 5 yazdi. Yeni ortak veri = 310
+[1779364817] Writer 4 bekliyor...
+[1779364817] Writer 6 yazdi. Yeni ortak veri = 320
+[1779364818] Writer 10 bekliyor...
+[1779364818] Writer 7 yazdi. Yeni ortak veri = 330
+[1779364818] Writer 5 bekliyor...
+[1779364819] Writer 6 bekliyor...
+[1779364819] Writer 8 yazdi. Yeni ortak veri = 340
+[1779364820] Writer 2 yazdi. Yeni ortak veri = 350
+[1779364820] Writer 7 bekliyor...
+[1779364821] Writer 8 yazdi. Yeni ortak veri = 360
+[1779364821] Writer 9 bekliyor...
+[1779364822] Writer 1 yazdi. Yeni ortak veri = 370
+[1779364822] Writer 2 bekliyor...
+[1779364823] Writer 3 yazdi. Yeni ortak veri = 380
+[1779364823] Writer 8 bekliyor...
+[1779364824] Writer 4 yazdi. Yeni ortak veri = 390
+[1779364824] Writer 1 bekliyor...
+[1779364825] Writer 3 bekliyor...
+[1779364825] Writer 10 yazdi. Yeni ortak veri = 400
+[1779364826] Writer 4 yazdi. Yeni ortak veri = 410
+[1779364826] Writer 5 bekliyor...
+[1779364827] Writer 10 bekliyor...
+[1779364827] Writer 6 yazdi. Yeni ortak veri = 420
+[1779364828] Writer 7 yazdi. Yeni ortak veri = 430
+[1779364828] Writer 4 bekliyor...
+[1779364829] Writer 6 bekliyor...
+[1779364829] Writer 9 yazdi. Yeni ortak veri = 440
+[1779364830] Writer 7 bekliyor...
+[1779364830] Writer 2 yazdi. Yeni ortak veri = 450
+[1779364831] Writer 8 yazdi. Yeni ortak veri = 460
+[1779364831] Writer 9 bekliyor...
+[1779364832] Writer 1 yazdi. Yeni ortak veri = 470
+[1779364832] Writer 2 bekliyor...
+[1779364833] Writer 3 yazdi. Yeni ortak veri = 480
+[1779364834] Writer 8 bekliyor...
+[1779364834] Writer 5 yazdi. Yeni ortak veri = 490
+[1779364834] Writer 1 bekliyor...
+[1779364835] Writer 10 yazdi. Yeni ortak veri = 500
+[1779364835] Writer 3 bekliyor...
+[1779364836] Writer 5 bekliyor...
+[1779364836] Writer 4 yazdi. Yeni ortak veri = 510
+[1779364837] Writer 10 bekliyor...
+[1779364837] Writer 6 yazdi. Yeni ortak veri = 520
+[1779364838] Writer 7 yazdi. Yeni ortak veri = 530
+[1779364839] Writer 4 bekliyor...
+[1779364839] Writer 9 yazdi. Yeni ortak veri = 540
+[1779364840] Writer 6 bekliyor...
+[1779364840] Writer 2 yazdi. Yeni ortak veri = 550
+[1779364841] Writer 7 bekliyor...
+[1779364841] Writer 8 yazdi. Yeni ortak veri = 560
+[1779364841] Writer 9 bekliyor...
+[1779364842] Writer 1 yazdi. Yeni ortak veri = 570
+[1779364843] Writer 2 bekliyor...
+[1779364843] Writer 3 yazdi. Yeni ortak veri = 580
+[1779364843] Writer 8 bekliyor...
+[1779364844] Writer 5 yazdi. Yeni ortak veri = 590
+[1779364845] Writer 1 yazdi. Yeni ortak veri = 600
+[1779364845] Writer 10 bekliyor...
+[1779364846] Writer 3 bekliyor...
+[1779364846] Writer 4 yazdi. Yeni ortak veri = 610
+[1779364847] Writer 5 bekliyor...
+[1779364847] Writer 6 yazdi. Yeni ortak veri = 620
+[1779364847] Writer 1 bekliyor...
+[1779364848] Writer 4 bekliyor...
+[1779364848] Writer 7 yazdi. Yeni ortak veri = 630
+[1779364849] Writer 6 bekliyor...
+[1779364849] Writer 9 yazdi. Yeni ortak veri = 640
+[1779364850] Writer 7 bekliyor...
+[1779364850] Writer 2 yazdi. Yeni ortak veri = 650
+[1779364851] Writer 8 yazdi. Yeni ortak veri = 660
+[1779364852] Writer 9 bekliyor...
+[1779364852] Writer 10 yazdi. Yeni ortak veri = 670
+[1779364852] Writer 2 bekliyor...
+[1779364853] Writer 8 bekliyor...
+[1779364853] Writer 3 yazdi. Yeni ortak veri = 680
+[1779364854] Writer 5 yazdi. Yeni ortak veri = 690
+[1779364855] Writer 10 bekliyor...
+[1779364855] Writer 3 bekliyor...
+[1779364855] Writer 1 yazdi. Yeni ortak veri = 700
+[1779364856] Writer 5 bekliyor...
+[1779364856] Writer 4 yazdi. Yeni ortak veri = 710
+[1779364857] Writer 1 bekliyor...
+[1779364857] Writer 6 yazdi. Yeni ortak veri = 720
+[1779364858] Writer 7 yazdi. Yeni ortak veri = 730
+[1779364858] Writer 4 bekliyor...
+[1779364859] Writer 9 yazdi. Yeni ortak veri = 740
+[1779364859] Writer 6 bekliyor...
+[1779364860] Writer 2 yazdi. Yeni ortak veri = 750
+[1779364860] Writer 7 bekliyor...
+[1779364861] Writer 9 yazdi. Yeni ortak veri = 760
+[1779364861] Writer 8 bekliyor...
+[1779364862] Writer 10 yazdi. Yeni ortak veri = 770
+[1779364862] Writer 2 bekliyor...
+[1779364863] Writer 3 yazdi. Yeni ortak veri = 780
+[1779364863] Writer 9 bekliyor...
+[1779364864] Writer 10 bekliyor...
+[1779364864] Writer 5 yazdi. Yeni ortak veri = 790
+[1779364865] Writer 1 yazdi. Yeni ortak veri = 800
+[1779364865] Writer 3 bekliyor...
+[1779364866] Writer 5 bekliyor...
+[1779364866] Writer 4 yazdi. Yeni ortak veri = 810
+[1779364867] Writer 6 yazdi. Yeni ortak veri = 820
+[1779364867] Writer 1 bekliyor...
+[1779364868] Writer 4 yazdi. Yeni ortak veri = 830
+[1779364868] Writer 7 bekliyor...
+[1779364869] Writer 6 yazdi. Yeni ortak veri = 840
+[1779364869] Writer 8 bekliyor...
+[1779364870] Writer 2 yazdi. Yeni ortak veri = 850
+[1779364870] Writer 4 bekliyor...
+[1779364871] Writer 9 yazdi. Yeni ortak veri = 860
+[1779364871] Writer 6 bekliyor...
+[1779364872] Writer 2 bekliyor...
+[1779364872] Writer 10 yazdi. Yeni ortak veri = 870
+[1779364873] Writer 3 yazdi. Yeni ortak veri = 880
+[1779364873] Writer 9 bekliyor...
+[1779364874] Writer 10 bekliyor...
+[1779364874] Writer 5 yazdi. Yeni ortak veri = 890
+[1779364875] Writer 3 yazdi. Yeni ortak veri = 900
+[1779364875] Writer 1 bekliyor...
+[1779364877] Writer 5 yazdi. Yeni ortak veri = 910
+[1779364877] Writer 7 bekliyor...
+[1779364878] Writer 8 yazdi. Yeni ortak veri = 920
+[1779364878] Writer 3 bekliyor...
+[1779364879] Writer 5 bekliyor...
+[1779364879] Writer 4 yazdi. Yeni ortak veri = 930
+[1779364880] Writer 6 yazdi. Yeni ortak veri = 940
+[1779364880] Writer 8 bekliyor...
+[1779364881] Writer 2 yazdi. Yeni ortak veri = 950
+[1779364882] Writer 9 yazdi. Yeni ortak veri = 960
+[1779364883] Writer 10 yazdi. Yeni ortak veri = 970
+[1779364883] Writer 2 bekliyor...
+[1779364884] Writer 1 yazdi. Yeni ortak veri = 980
+[1779364884] Writer 9 bekliyor...
+[1779364885] Writer 7 yazdi. Yeni ortak veri = 990
+[1779364885] Writer 10 bekliyor...
+[1779364886] Writer 1 bekliyor...
+[1779364886] Writer 3 yazdi. Yeni ortak veri = 1000
+[1779364887] Writer 7 bekliyor...
+[1779364887] Writer 5 yazdi. Yeni ortak veri = 1010
+[1779364888] Writer 8 yazdi. Yeni ortak veri = 1020
+[1779364889] Writer 2 yazdi. Yeni ortak veri = 1030
+[1779364890] Writer 8 bekliyor...
+[1779364890] Writer 9 yazdi. Yeni ortak veri = 1040
+[1779364891] Writer 10 yazdi. Yeni ortak veri = 1050
+[1779364892] Writer 1 yazdi. Yeni ortak veri = 1060
+[1779364893] Writer 7 yazdi. Yeni ortak veri = 1070
+[1779364893] Writer 10 bekliyor...
+[1779364894] Writer 8 yazdi. Yeni ortak veri = 1080
+[1779364895] Writer 10 yazdi. Yeni ortak veri = 1090
+[1779364895] Writer 7 bekliyor...
+[1779364896] Writer 7 yazdi. Yeni ortak veri = 1100
+[1779364897] Reader 1 okudu. Ortak veri = 1100
+[1779364897] Reader 14 okudu. Ortak veri = 1100
+[1779364897] Reader 12 okudu. Ortak veri = 1100
+[1779364897] Reader 15 okudu. Ortak veri = 1100
+[1779364897] Reader 13 okudu. Ortak veri = 1100
+[1779364897] Reader 8 okudu. Ortak veri = 1100
+[1779364897] Reader 7 okudu. Ortak veri = 1100
+[1779364897] Reader 9 okudu. Ortak veri = 1100
+[1779364897] Reader 5 okudu. Ortak veri = 1100
+[1779364897] Reader 2 okudu. Ortak veri = 1100
+[1779364897] Reader 11 okudu. Ortak veri = 1100
+[1779364897] Reader 3 okudu. Ortak veri = 1100
+[1779364897] Reader 10 okudu. Ortak veri = 1100
+[1779364897] Reader 6 okudu. Ortak veri = 1100
+[1779364897] Reader 4 okudu. Ortak veri = 1100
+[1779364900] Reader 12 okudu. Ortak veri = 1100
+[1779364900] Reader 7 okudu. Ortak veri = 1100
+[1779364900] Reader 5 okudu. Ortak veri = 1100
+[1779364900] Reader 11 okudu. Ortak veri = 1100
+[1779364900] Reader 6 okudu. Ortak veri = 1100
+[1779364900] Reader 4 okudu. Ortak veri = 1100
+[1779364900] Reader 1 okudu. Ortak veri = 1100
+[1779364900] Reader 14 okudu. Ortak veri = 1100
+[1779364900] Reader 15 okudu. Ortak veri = 1100
+[1779364900] Reader 13 okudu. Ortak veri = 1100
+[1779364900] Reader 8 okudu. Ortak veri = 1100
+[1779364900] Reader 2 okudu. Ortak veri = 1100
+[1779364900] Reader 3 okudu. Ortak veri = 1100
+[1779364900] Reader 10 okudu. Ortak veri = 1100
+[1779364900] Reader 9 okudu. Ortak veri = 1100
+[1779364902] Reader 12 okudu. Ortak veri = 1100
+[1779364902] Reader 7 okudu. Ortak veri = 1100
+[1779364902] Reader 14 okudu. Ortak veri = 1100
+[1779364902] Reader 15 okudu. Ortak veri = 1100
+[1779364902] Reader 13 okudu. Ortak veri = 1100
+[1779364902] Reader 8 okudu. Ortak veri = 1100
+[1779364903] Reader 5 okudu. Ortak veri = 1100
+[1779364903] Reader 11 okudu. Ortak veri = 1100
+[1779364903] Reader 6 okudu. Ortak veri = 1100
+[1779364903] Reader 4 okudu. Ortak veri = 1100
+[1779364903] Reader 1 okudu. Ortak veri = 1100
+[1779364903] Reader 2 okudu. Ortak veri = 1100
+[1779364903] Reader 3 okudu. Ortak veri = 1100
+[1779364903] Reader 10 okudu. Ortak veri = 1100
+[1779364903] Reader 9 okudu. Ortak veri = 1100
+[1779364904] Reader 12 okudu. Ortak veri = 1100
+[1779364904] Reader 7 okudu. Ortak veri = 1100
+[1779364904] Reader 13 okudu. Ortak veri = 1100
+[1779364904] Reader 14 okudu. Ortak veri = 1100
+[1779364904] Reader 15 okudu. Ortak veri = 1100
+[1779364904] Reader 8 okudu. Ortak veri = 1100
+[1779364905] Reader 5 okudu. Ortak veri = 1100
+[1779364905] Reader 11 okudu. Ortak veri = 1100
+[1779364905] Reader 6 okudu. Ortak veri = 1100
+[1779364905] Reader 4 okudu. Ortak veri = 1100
+[1779364905] Reader 1 okudu. Ortak veri = 1100
+[1779364905] Reader 2 okudu. Ortak veri = 1100
+[1779364905] Reader 3 okudu. Ortak veri = 1100
+[1779364905] Reader 10 okudu. Ortak veri = 1100
+[1779364905] Reader 9 okudu. Ortak veri = 1100
+[1779364907] Reader 12 okudu. Ortak veri = 1100
+[1779364907] Reader 7 okudu. Ortak veri = 1100
+[1779364907] Reader 5 okudu. Ortak veri = 1100
+[1779364907] Reader 11 okudu. Ortak veri = 1100
+[1779364907] Reader 6 okudu. Ortak veri = 1100
+[1779364907] Reader 13 okudu. Ortak veri = 1100
+[1779364907] Reader 4 okudu. Ortak veri = 1100
+[1779364907] Reader 1 okudu. Ortak veri = 1100
+[1779364907] Reader 2 okudu. Ortak veri = 1100
+[1779364907] Reader 3 okudu. Ortak veri = 1100
+[1779364907] Reader 10 okudu. Ortak veri = 1100
+[1779364907] Reader 9 okudu. Ortak veri = 1100
+[1779364907] Reader 14 okudu. Ortak veri = 1100
+[1779364907] Reader 15 okudu. Ortak veri = 1100
+[1779364907] Reader 8 okudu. Ortak veri = 1100
+[1779364909] Reader 12 okudu. Ortak veri = 1100
+[1779364909] Reader 7 okudu. Ortak veri = 1100
+[1779364909] Reader 13 okudu. Ortak veri = 1100
+[1779364909] Reader 14 okudu. Ortak veri = 1100
+[1779364909] Reader 15 okudu. Ortak veri = 1100
+[1779364909] Reader 8 okudu. Ortak veri = 1100
+[1779364910] Reader 5 okudu. Ortak veri = 1100
+[1779364910] Reader 11 okudu. Ortak veri = 1100
+[1779364910] Reader 6 okudu. Ortak veri = 1100
+[1779364910] Reader 1 okudu. Ortak veri = 1100
+[1779364910] Reader 2 okudu. Ortak veri = 1100
+[1779364910] Reader 3 okudu. Ortak veri = 1100
+[1779364910] Reader 10 okudu. Ortak veri = 1100
+[1779364910] Reader 9 okudu. Ortak veri = 1100
+[1779364910] Reader 4 okudu. Ortak veri = 1100
+[1779364911] Reader 12 okudu. Ortak veri = 1100
+[1779364911] Reader 7 okudu. Ortak veri = 1100
+[1779364911] Reader 14 okudu. Ortak veri = 1100
+[1779364911] Reader 15 okudu. Ortak veri = 1100
+[1779364911] Reader 8 okudu. Ortak veri = 1100
+[1779364911] Reader 13 okudu. Ortak veri = 1100
+[1779364912] Reader 5 okudu. Ortak veri = 1100
+[1779364912] Reader 9 okudu. Ortak veri = 1100
+[1779364912] Reader 11 okudu. Ortak veri = 1100
+[1779364912] Reader 6 okudu. Ortak veri = 1100
+[1779364912] Reader 1 okudu. Ortak veri = 1100
+[1779364912] Reader 2 okudu. Ortak veri = 1100
+[1779364912] Reader 3 okudu. Ortak veri = 1100
+[1779364912] Reader 10 okudu. Ortak veri = 1100
+[1779364912] Reader 4 okudu. Ortak veri = 1100
+[1779364913] Reader 12 okudu. Ortak veri = 1100
+[1779364913] Reader 7 okudu. Ortak veri = 1100
+[1779364913] Reader 14 okudu. Ortak veri = 1100
+[1779364913] Reader 13 okudu. Ortak veri = 1100
+[1779364913] Reader 15 okudu. Ortak veri = 1100
+[1779364913] Reader 8 okudu. Ortak veri = 1100
+[1779364914] Reader 5 okudu. Ortak veri = 1100
+[1779364914] Reader 9 okudu. Ortak veri = 1100
+[1779364914] Reader 11 okudu. Ortak veri = 1100
+[1779364914] Reader 6 okudu. Ortak veri = 1100
+[1779364914] Reader 1 okudu. Ortak veri = 1100
+[1779364914] Reader 2 okudu. Ortak veri = 1100
+[1779364914] Reader 3 okudu. Ortak veri = 1100
+[1779364914] Reader 10 okudu. Ortak veri = 1100
+[1779364914] Reader 4 okudu. Ortak veri = 1100
+[1779364915] Reader 7 okudu. Ortak veri = 1100
+[1779364915] Reader 12 okudu. Ortak veri = 1100
+[1779364915] Reader 14 okudu. Ortak veri = 1100
+[1779364915] Reader 13 okudu. Ortak veri = 1100
+[1779364915] Reader 15 okudu. Ortak veri = 1100
+[1779364915] Reader 8 okudu. Ortak veri = 1100
+[1779364916] Reader 5 okudu. Ortak veri = 1100
+[1779364916] Reader 9 okudu. Ortak veri = 1100
+[1779364916] Reader 11 okudu. Ortak veri = 1100
+[1779364916] Reader 6 okudu. Ortak veri = 1100
+[1779364916] Reader 1 okudu. Ortak veri = 1100
+[1779364916] Reader 2 okudu. Ortak veri = 1100
+[1779364916] Reader 3 okudu. Ortak veri = 1100
+[1779364916] Reader 10 okudu. Ortak veri = 1100
+[1779364916] Reader 4 okudu. Ortak veri = 1100
+[1779364918] Reader 5 okudu. Ortak veri = 1100
+[1779364918] Reader 1 okudu. Ortak veri = 1100
+[1779364918] Reader 2 okudu. Ortak veri = 1100
+[1779364918] Reader 3 okudu. Ortak veri = 1100
+[1779364918] Reader 10 okudu. Ortak veri = 1100
+[1779364918] Reader 4 okudu. Ortak veri = 1100
+[1779364918] Reader 11 okudu. Ortak veri = 1100
+[1779364918] Reader 6 okudu. Ortak veri = 1100
+[1779364918] Reader 9 okudu. Ortak veri = 1100
+
+============================================
+ Simulation Report
+============================================
+Toplam reader sayisi       : 15
+Toplam writer sayisi       : 10
+Toplam okuma islemi        : 150
+Toplam yazma islemi        : 100
+Reader bekleme sayisi      : 15
+Writer bekleme sayisi      : 100
+Final sharedData           : 1100
+Deadlock durumu            : Tespit edilmedi
