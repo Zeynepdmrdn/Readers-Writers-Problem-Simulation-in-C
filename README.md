@@ -1,5 +1,6 @@
-# Readers-Writers Problem Simulation in C
 
+# Readers-Writers Problem Simulation in C 
+=============================================
 Bu projede klasik **Readers-Writers senkronizasyon problemi**,  
 C dili ve POSIX Threads (`pthread`) kullanılarak implemente edilmiştir.
 
@@ -10,7 +11,41 @@ Amaç:
 - rwlock ve condition variable kullanımını uygulamalı göstermek
 
 ---
+# Programlama Dili ve Sürüm
 
+- C
+- GCC 16.1.0
+- POSIX Threads (pthread)
+
+---
+
+# Gerekli Bağımlılıklar
+
+- GCC Compiler
+- pthread library
+
+---
+
+# Derleme Komutu
+
+```bash
+gcc src/main.c -o readers_writers.exe -pthread
+```
+
+---
+
+# Çalıştırma Komutu
+
+```bash
+./readers_writers.exe
+```
+
+---
+
+# Bilinen Sorunlar
+
+- Stress test sırasında yoğun thread çıktısı nedeniyle terminal çıktısı uzun sürebilir.
+- Intentional deadlock demo dosyası bilinçli olarak kilitlenme davranışı göstermektedir.
 # Problem Tanımı
 
 Readers-Writers problemi, işletim sistemlerinde ve concurrent programming alanında sık kullanılan klasik bir senkronizasyon problemidir.
